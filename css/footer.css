@@ -1,0 +1,22 @@
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 7px;
+}
+.keyboard-column {
+  width: 40px;
+  height: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 15px;
+  background-color: rgb(212, 214, 218);
+  border-radius: 5px;
+  margin: 3px;
+}
+.wide {
+  width: 70px;
+  font-size: 13px;
+}
